@@ -1,0 +1,2 @@
+Bem vindos ao Projeto História e Memória. 
+Este projeto faz parte do projeto de pesquisa com o mesmo nome. Seu objetivo é realizar o resgate de documentos históricos, que eram físicos (e deteriorados) e a partir deste projeto serão disponibilizados online, em formato digital.
